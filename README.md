@@ -11,6 +11,8 @@ Can we predict whether a Chicago food inspection will **Pass or Fail** using inf
 
 ## Data
 
+**Dataset note:** The results presented in this README and the accompanying presentation are based on the Chicago Food Inspections dataset accessed on November 24, 2026. As this dataset is regularly updated, rerunning the notebook with the latest data may produce different results.
+
 - **Source:** [City of Chicago Data Portal — Food Inspections](https://data.cityofchicago.org/Health-Human-Services/Food-Inspections/4ijn-s7e5)
 - **Data accessed:** November 24, 2026
 - **What one row represents:** One food inspection record
